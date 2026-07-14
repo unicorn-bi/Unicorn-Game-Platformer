@@ -24,24 +24,24 @@ A built-in simulator (device serial `UN-0000.00.00`) is also available if you do
 
 Select your device and click 'connect'.
 
-![drawing](img/ConnectionPlatformer.png)
+![drawing](IMG/ConnectionPlatformer.png)
 
 Wait until the electrodes in the signal quality check in the upper right corner turned green. In order to be able to control the BCI you have to perform a training. Click 'Start Training' to start the training. Concentrate on the flashing object.
 
-![drawing](img/Training.png)
+![drawing](IMG/Training.png)
 
 After the training session is finished, the dot in the upper right corner will change color to indicate the quality of the training run. A good training turns the dot green, an acceptable training turns it yellow, and a bad training run turns it red. Click 'Continue' to start the game, or 'Retrain' if you want to repeat the training to improve performance.
 
 The goal of the game is to collect all coins and reach the finish area. You move the avatar with the arrow keys of the keyboard. You can only collect all coins if you are able to focus on the flickering items and destroy them with the BCI. Only if you can control both the keyboard and the BCI are you able to accomplish the game.
 
-![drawing](img/TrainingCompleted.png)
+![drawing](IMG/TrainingCompleted.png)
 
-![drawing](img/Scene1.png)
+![drawing](IMG/Scene1.png)
 
 Be careful not to get too close to the edge of this small world, or you might fall off. Stay at a safe distance to finish the game successfully. If you do fall, don't worry, the game will start again automatically.
 
-![drawing](img/Fall.png)
+![drawing](IMG/Fall.png)
 
 The finish area is the brightly colored area at the end of the map.
 
-![drawing](img/Goal.png)
+![drawing](IMG/Goal.png)
